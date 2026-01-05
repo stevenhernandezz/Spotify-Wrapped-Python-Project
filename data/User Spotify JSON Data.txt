@@ -1,0 +1,1 @@
+This folder is for the user's Spotify JSON data (not included for privacy).
